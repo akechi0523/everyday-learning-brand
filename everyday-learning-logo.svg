@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#135866"/>
+  <circle cx="256" cy="256" r="232" fill="#16606F"/>
+  <g transform="translate(0,-34)">
+  <g stroke="#FFC94D" stroke-width="18" stroke-linecap="round">
+    <line x1="256" y1="194" x2="256" y2="152"/>
+    <line x1="182" y1="230" x2="154" y2="202"/>
+    <line x1="330" y1="230" x2="358" y2="202"/>
+    <line x1="156" y1="268" x2="122" y2="256"/>
+    <line x1="356" y1="268" x2="390" y2="256"/>
+  </g>
+  <circle cx="256" cy="304" r="84" fill="#FDB43C"/>
+  <path d="M256 322 C218 310 166 304 104 316 L104 416 C166 404 218 410 256 434 Z" fill="#0B3540"/>
+  <path d="M256 322 C294 310 346 304 408 316 L408 416 C346 404 294 410 256 434 Z" fill="#0B3540"/>
+  <path d="M256 322 C218 298 166 292 104 304 L104 404 C166 392 218 398 256 422 Z" fill="#FFFDF7"/>
+  <path d="M256 322 C294 298 346 292 408 304 L408 404 C346 392 294 398 256 422 Z" fill="#F1ECDF"/>
+  <g stroke="#A9C9CF" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M130 334 C170 327 206 330 236 343"/>
+    <path d="M130 360 C170 353 206 356 236 369"/>
+    <path d="M382 334 C342 327 306 330 276 343"/>
+    <path d="M382 360 C342 353 306 356 276 369"/>
+  </g>
+  <line x1="256" y1="322" x2="256" y2="422" stroke="#135866" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
